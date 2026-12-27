@@ -4,8 +4,7 @@ const sleep = ms => new Promise(resolve => setTimeout(resolve, ms))
 const test = process.argv.includes('--test')
 const hook = process.env.PS5_WEBHOOK?.trim()
 const items = [
- ['PSD001-PSDE01835_51-PS5CONSOLEDECL5E','PlayStation®5 console (modelgroep - slim)*'],
- ['PSD001-PSDE01835_51-PS5FORTNIT3TFSFE','PlayStation®5 console - Fortnite® Cobalt Star bundel (modelgroep - slim)*'],
+ ['PSD001-PSDE01929_59-PS5CONSOLEHB2OYE','PlayStation®5 Console - 1 TB'],
  ['PSD001-PSDE01929_59-PS5CONSOLETBMPGE','PlayStation®5 Console 1 TB - Fortnite Flowering Chaos bundel']
 ].map(([id,name])=>({name,url:'https://www.playstation.com/api/pdp-redirect/?locale=nl-nl&id='+id,errors:0}))
 async function notify(content){

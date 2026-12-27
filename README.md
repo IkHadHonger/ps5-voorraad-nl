@@ -1,6 +1,6 @@
 # PS5 Nederland
 
-Controleert drie Nederlandse PlayStation-productpagina’s op een actieve winkelwagenknop en een vermelding van de disksleuf. De melder plaatst geen bestellingen.
+Controleert de Nederlandse productpagina’s voor de PS5 Console 1 TB en de Fortnite Flowering Chaos-bundel op een actieve winkelwagenknop en een vermelding van de disksleuf. De melder plaatst geen bestellingen.
 
 Stel de Discord-webhook in als repository secret PS5_WEBHOOK onder Settings → Secrets and variables → Actions. Start daarna PS5 Nederland via Actions → Run workflow voor een statusbericht. Pushes testen alleen de productpagina’s.
 
